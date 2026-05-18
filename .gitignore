@@ -1,0 +1,4 @@
+.env
+mcp-openweather/
+__pycache__/
+*.pyc
